@@ -1,0 +1,51 @@
+def fibo(n):
+    if n == 0:
+        return 0
+    if n == 1:
+        return 1
+
+    else: return fibo(n-1) + fibo(n-2)
+
+a = fibo (80)
+print (a)
+
+
+
+def betik(listem)
+        sayac = 0
+        try:
+            while True:
+                x = listem[sayac]
+                sayac = sayac + 1
+        except :
+
+                print(sayac)
+
+
+f = open('mehmet','r' ,encoding = 'utf-8')
+print(f.read())
+
+
+with open("Mehmet.txt", "a") as f:
+  f.write("ahmet,mehmet,hüseyin")
+
+
+dizim=['ırmak','sude','damla','miray']
+  for i in dizim:
+      with open("Mehmet.txt", "a", encoding='utf-8') as f:
+          f.write(i)
+
+
+from yfs    import *
+prin(len(sozluk))
+
+
+from yfs2 import Muhammed
+for i in Muhammed:
+
+x=i["date"]
+k.append(x)
+print(x)
+
+
+
